@@ -1,6 +1,6 @@
 # Diagrama de classes: Urna Cidadã
 
-Diagrama atualizado conforme o código do repositório (pacotes `modelo`, `controlador`, `repositorio` e `visao`).
+Diagrama atualizado
 
 ```mermaid
 classDiagram
